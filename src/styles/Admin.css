@@ -1,0 +1,275 @@
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.admin-loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 18px;
+  color: #666;
+}
+
+.admin-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: #333;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  justify-content: center;
+}
+
+.admin-tab {
+  padding: 12px 32px;
+  border: none;
+  border-radius: 8px;
+  background: #D4D4D4;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.admin-tab.active {
+  background: #9C9BFF;
+  color: #fff;
+}
+
+.admin-tab:hover:not(.active) {
+  background: #C0C0C0;
+}
+
+.admin-section {
+  background: #D4D4D4;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.admin-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.admin-filter-input,
+.admin-filter-select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 14px;
+  min-width: 180px;
+}
+
+.admin-table-container {
+  background: #D4D4D4;
+  border-radius: 12px;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #C0C0C0;
+}
+
+.admin-table th {
+  background: #C0C0C0;
+  font-weight: 700;
+  color: #333;
+}
+
+.admin-table tr:hover {
+  background: rgba(156, 155, 255, 0.1);
+}
+
+.admin-input,
+.admin-select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 14px;
+  width: 100%;
+  min-width: 120px;
+}
+
+.admin-input-small {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 14px;
+  width: 60px;
+}
+
+.admin-btn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.admin-btn.delete {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.admin-btn.delete:hover {
+  opacity: 0.9;
+}
+
+.admin-btn.small {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.admin-subtitle {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.rosters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.roster-card {
+  background: #C0C0C0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.roster-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #333;
+}
+
+.roster-card-info {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.roster-members h4 {
+  font-size: 14px;
+  margin: 16px 0 8px 0;
+  color: #333;
+}
+
+.roster-member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #999;
+  font-size: 14px;
+}
+
+.roster-member:last-child {
+  border-bottom: none;
+}
+
+.roster-member small {
+  color: #666;
+  font-size: 12px;
+}
+
+.roster-empty {
+  font-size: 13px;
+  color: #888;
+  font-style: italic;
+}
+.admin-create-card {
+  background: #C0C0C0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.admin-create-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.admin-create-hint {
+  margin: -12px 0 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.admin-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.admin-form-field.wide {
+  grid-column: 1 / -1;
+}
+
+.admin-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 14px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.admin-btn.create {
+  background: #27ae60;
+  color: #fff;
+  padding: 10px 18px;
+}
+
+.admin-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .admin-create-header {
+    flex-direction: column;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

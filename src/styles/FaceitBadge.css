@@ -1,0 +1,46 @@
+.faceit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.faceit-badge-dot {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 10px;
+}
+
+.faceit-badge--verified {
+  color: #1565ff;
+  background: rgba(21, 101, 255, 0.12);
+}
+
+.faceit-badge--verified .faceit-badge-dot {
+  color: #fff;
+  background: #1565ff;
+}
+
+.faceit-badge--empty {
+  color: #777;
+  background: rgba(120, 120, 120, 0.16);
+}
+
+.faceit-badge--empty .faceit-badge-dot {
+  color: #fff;
+  background: #9a9a9a;
+}
+
+.faceit-badge--compact {
+  padding: 0;
+  background: transparent;
+}

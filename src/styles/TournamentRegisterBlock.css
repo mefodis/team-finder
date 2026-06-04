@@ -1,0 +1,149 @@
+
+.trb-wrap {
+  background: #D4D4D4;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.trb-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 16px 0;
+}
+
+.trb-registered {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.trb-registered-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #d5f5e3;
+  color: #1e8449;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 10px 18px;
+  border-radius: 10px;
+}
+
+.trb-unregister-btn {
+  background: transparent;
+  border: 2px solid #e74c3c;
+  color: #e74c3c;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+
+.trb-unregister-btn:hover:not(:disabled) {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.trb-unregister-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.trb-warning {
+  background: #fff8e1;
+  border: 2px solid #f39c12;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.trb-warning-icon {
+  font-size: 24px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.trb-warning-text strong {
+  display: block;
+  font-size: 15px;
+  color: #7d5a00;
+  margin-bottom: 4px;
+}
+
+.trb-warning-text span {
+  font-size: 13px;
+  color: #9a7000;
+}
+
+.trb-warning-text a {
+  color: #9C9BFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.trb-warning-text a:hover {
+  text-decoration: underline;
+}
+
+.trb-ready {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.trb-team-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.trb-team-name {
+  font-weight: 700;
+  color: #333;
+  font-size: 16px;
+}
+
+.trb-team-members {
+  font-size: 13px;
+  color: #666;
+}
+
+.trb-register-btn {
+  background: #9C9BFF;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.trb-register-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.trb-register-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.trb-closed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #888;
+  font-size: 14px;
+  font-style: italic;
+}

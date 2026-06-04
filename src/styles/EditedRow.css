@@ -1,0 +1,45 @@
+.form-group {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #C0C0C0;
+  color: #333;
+  font-size: 15px;
+}
+
+.input:focus {
+  background: #B0B0B0;
+  outline: none;
+}
+
+.input-disabled {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #B0B0B0;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #C0C0C0;
+  color: #333;
+  font-size: 15px;
+}

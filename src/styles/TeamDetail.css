@@ -1,0 +1,289 @@
+.team-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.team-detail-header {
+  background: #D4D4D4;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.team-detail-logo {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-detail-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.team-detail-header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.team-detail-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.team-detail-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.team-rating-badge {
+  background: #9C9BFF;
+  color: #fff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.team-status-badge {
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.team-status-badge.open {
+  background: #27ae60;
+  color: #fff;
+}
+
+.team-status-badge.full {
+  background: #999;
+  color: #fff;
+}
+
+.team-detail-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.team-meta-item {
+  background: #D4D4D4;
+  border-radius: 12px;
+  padding: 16px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 130px;
+}
+
+.team-meta-label {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.team-meta-value {
+  font-size: 17px;
+  font-weight: 700;
+  color: #333;
+}
+
+.team-detail-section {
+  background: #D4D4D4;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.team-detail-section-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 16px 0;
+}
+
+.team-detail-empty {
+  color: #888;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.team-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-member-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #C0C0C0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-decoration: none;
+  transition: background 0.15s;
+  gap: 12px;
+}
+
+.team-member-row:hover {
+  background: #B4B4B4;
+}
+
+.team-member-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.team-member-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.team-member-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.team-member-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.team-member-captain {
+  font-size: 11px;
+  color: #9C9BFF;
+  font-weight: 700;
+}
+
+.team-member-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.team-member-role {
+  font-size: 13px;
+  color: #555;
+  font-weight: 600;
+}
+
+.team-member-elo {
+  font-size: 12px;
+  color: #888;
+}
+
+.team-tournaments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-tournament-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #C0C0C0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.team-tournament-row:hover {
+  background: #B4B4B4;
+}
+
+.team-tournament-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.team-detail-apply {
+  display: flex;
+  justify-content: center;
+}
+
+.apply-btn {
+  background: #9C9BFF;
+  color: #fff;
+  border: none;
+  padding: 13px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.apply-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.apply-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.apply-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.apply-sent-badge {
+  background: #27ae60;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.apply-cancel-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.apply-cancel-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.apply-full-note,
+.apply-member-note {
+  color: #888;
+  font-size: 14px;
+  font-style: italic;
+}

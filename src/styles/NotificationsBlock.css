@@ -1,0 +1,75 @@
+.notifications-block {
+  background: #fff;
+  border: 2px solid #e74c3c;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.notifications-block-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 16px 0;
+  text-align: center;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notification-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #F5F5F5;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.notification-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.notification-text {
+  flex: 1;
+}
+
+.notification-text strong {
+  display: block;
+  font-size: 15px;
+  color: #c0392b;
+  margin-bottom: 2px;
+}
+
+.notification-text span {
+  font-size: 13px;
+  color: #666;
+}
+
+.notification-dismiss-btn {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #e74c3c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.notification-dismiss-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.notification-dismiss-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

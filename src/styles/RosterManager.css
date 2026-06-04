@@ -1,0 +1,127 @@
+.roster-manager {
+
+}
+
+.roster-header {
+  margin-bottom: 20px;
+}
+
+.roster-team-select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 15px;
+  min-width: 320px;
+}
+
+.roster-team-info {
+  margin-bottom: 20px;
+}
+
+.roster-team-info h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.roster-team-info span {
+  font-size: 14px;
+  color: #666;
+}
+
+.roster-placeholder {
+  text-align: center;
+  padding: 48px;
+  color: #888;
+  font-style: italic;
+  font-size: 15px;
+}
+
+.roster-captain-badge {
+  background: #9C9BFF;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.roster-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.roster-move-btn {
+  background: #9C9BFF;
+  color: #fff;
+}
+
+.roster-move-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.roster-add-section {
+  background: #C0C0C0;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+.roster-add-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #555;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.roster-add-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.roster-add-select {
+  flex: 1;
+  min-width: 220px;
+}
+
+.roster-add-btn {
+  background: #27ae60;
+  color: #fff;
+  padding: 8px 20px;
+  white-space: nowrap;
+}
+
+.roster-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.roster-add-empty {
+  font-size: 13px;
+  color: #888;
+  font-style: italic;
+  margin: 8px 0 0 0;
+}
+
+.roster-captain-btn {
+  background: #f39c12;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.roster-captain-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.roster-captain-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

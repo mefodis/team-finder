@@ -1,0 +1,224 @@
+.player-detail-card {
+  background: #D4D4D4;
+  border-radius: 16px;
+  padding: 36px 40px;
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.detail-back-link {
+  display: inline-block;
+  color: #9C9BFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.detail-back-link:hover {
+  opacity: 0.75;
+}
+
+.player-detail-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.player-detail-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #9C9BFF;
+  flex-shrink: 0;
+}
+
+.player-detail-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.player-detail-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.player-detail-name {
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.player-detail-team-badge {
+  display: inline-block;
+  background: #9C9BFF;
+  color: #fff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.player-detail-team-badge:hover {
+  opacity: 0.85;
+}
+
+.player-detail-free-badge {
+  display: inline-block;
+  background: #27ae60;
+  color: #fff;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.player-detail-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.player-stat-item {
+  background: #C0C0C0;
+  border-radius: 12px;
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 110px;
+  flex: 1;
+}
+
+.player-stat-label {
+  font-size: 11px;
+  color: #777;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.player-stat-value {
+  font-size: 17px;
+  font-weight: 700;
+  color: #333;
+}
+
+.player-detail-section {
+  background: #C0C0C0;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.player-detail-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 14px 0;
+}
+
+.player-detail-team-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.team-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.team-info-label {
+  color: #666;
+}
+
+.team-info-value {
+  color: #333;
+  font-weight: 600;
+}
+
+.team-info-link {
+  color: #9C9BFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.team-info-link:hover {
+  text-decoration: underline;
+}
+
+.player-captain-badge {
+  background: #9C9BFF;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.player-detail-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.player-invite-btn {
+  background: #9C9BFF;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.player-invite-btn:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+.player-invite-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.invite-sent-badge {
+  background: #27ae60;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.player-in-team-note {
+  color: #888;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.player-faceit-link {
+  display: inline-flex;
+  align-self: center;
+  color: #1565ff;
+  font-weight: 800;
+  text-decoration: none;
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A0000"/>
+      <stop offset="100%" style="stop-color:#2D0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="url(#bg)"/>
+  <rect x="30" y="30" width="140" height="140" rx="12" fill="none" stroke="#E8002D" stroke-width="2" opacity="0.4"/>
+  <text x="100" y="108" font-family="Arial Black, Arial" font-weight="900" font-size="42" fill="#E8002D" text-anchor="middle">MOUZ</text>
+</svg>
